@@ -1,0 +1,11 @@
+# Role SP split for a 110-SP sprint
+# FN1: 1–15, FN2: 16–EOM
+# Roles must match resources.csv 'role'
+total_sprint_story_points: 110
+roles:
+  Frontend: 22
+  Backend: 22
+  QA: 22
+  BA: 22
+  HTML: 11
+  DBA: 11
